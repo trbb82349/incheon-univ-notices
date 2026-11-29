@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-11-29 08:07",
+    "last_updated": "2026-11-29 12:37",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,14 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "2026 인천대학교-재능대학교 AI 게임잼(With NC AI VARCO)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/433862/artclView",
+          "writer": "RISE전략과",
+          "date": "2026.11.29",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "「2026 외국인 창업대전(OASIS-6) Global Startup Challenge」",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/433857/artclView",
@@ -2405,14 +2413,6 @@
           "date": "2026.09.17",
           "relevant": true,
           "matched_dept": null
-        },
-        {
-          "title": "[평생교육원 교학과] 2026-2학기 국가근로 장학생 추가 선발 결과 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/430628/artclView",
-          "writer": "평생교육원 교학과",
-          "date": "2026.09.17",
-          "relevant": false,
-          "matched_dept": "교학과"
         }
       ],
       "error": null
