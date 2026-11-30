@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-11-30 13:05",
+    "last_updated": "2026-12-01 08:07",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,22 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "「인천대학교 8경 공모전」 결과 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/433910/artclView",
+          "writer": "홍보과",
+          "date": "2026.11.30",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[생협] 2026-2학기 국가근로장학생 선발결과 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/433892/artclView",
+          "writer": "소비자생활협동조합",
+          "date": "2026.11.30",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "[국제교류과] -2027년 하반기 파견- 디즈니 인턴 프로그램 모집 안내 (~26.12.24.(목) 까지)",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/433884/artclView",
@@ -2397,22 +2413,6 @@
           "date": "2026.09.17",
           "relevant": true,
           "matched_dept": null
-        },
-        {
-          "title": "2026학년도 2학기 출결 및 공결 사항 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/430689/artclView",
-          "writer": "학사과",
-          "date": "2026.09.17",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[융합자유전공대학] 자유전공학부 생활밀착형 멘토링 I&U CONNECT 멘토 모집",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/430683/artclView",
-          "writer": "융합자유전공대학",
-          "date": "2026.09.17",
-          "relevant": false,
-          "matched_dept": "융합자유전공, 자유전공학부"
         }
       ],
       "error": null
@@ -2527,38 +2527,6 @@
           "matched_dept": null
         },
         {
-          "title": "📢 데이터과학과 내규",
-          "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/429738/artclView",
-          "writer": "데이터과학과",
-          "date": "2026.09.01",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "2026학년도 2학기 재수강(수기) 신청 안내",
-          "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/429769/artclView",
-          "writer": "데이터과학과",
-          "date": "2026.09.01",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "2026-2학기 데이터과학과 개설강좌 증원 신청 안내(9/2(수) 15시 마감)",
-          "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/429752/artclView",
-          "writer": "데이터과학과",
-          "date": "2026.09.01",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "2026-2학기 경영대학 동아리 활동지원 안내",
-          "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/429735/artclView",
-          "writer": "데이터과학과",
-          "date": "2026.09.01",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
           "title": "2026년도 4대폭력 예방교육 실시 안내(~12/31(목)까지)",
           "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/424611/artclView",
           "writer": "데이터과학과",
@@ -2622,6 +2590,14 @@
       "url": "https://lib.inu.ac.kr/library-guide/news/notice?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "★ 2027년 2월 학위논문 졸업자 dCollection 제출 안내(12/28~1/20)",
+          "link": "https://lib.inu.ac.kr/library-guide/news/notice/im2kmu9135d8yu1w",
+          "writer": "조*주",
+          "date": "2026.11.30",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "2026년 12월 국내외 전자정보 온라인 이용교육 안내",
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/h4hbnqxy5zx44bmz",
@@ -3376,6 +3352,14 @@
       "notices": [
         {
           "title": "에타 홍보게시판 보기",
+          "link": "https://everytime.kr/367564?remind=2026-12-01",
+          "writer": "정기 알림",
+          "date": "2026.12.01",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "에타 홍보게시판 보기",
           "link": "https://everytime.kr/367564?remind=2026-11-27",
           "writer": "정기 알림",
           "date": "2026.11.27",
@@ -3571,14 +3555,6 @@
           "link": "https://everytime.kr/367564?remind=2026-09-04",
           "writer": "정기 알림",
           "date": "2026.09.04",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "에타 홍보게시판 보기",
-          "link": "https://everytime.kr/367564?remind=2026-09-01",
-          "writer": "정기 알림",
-          "date": "2026.09.01",
           "relevant": true,
           "matched_dept": null
         }
@@ -4024,6 +4000,14 @@
       "notices": [
         {
           "title": "캠퍼스픽 대외활동 게시판 보기",
+          "link": "https://www.campuspick.com/activity?remind=2026-12-01",
+          "writer": "정기 알림",
+          "date": "2026.12.01",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "캠퍼스픽 대외활동 게시판 보기",
           "link": "https://www.campuspick.com/activity?remind=2026-11-24",
           "writer": "정기 알림",
           "date": "2026.11.24",
@@ -4115,14 +4099,6 @@
           "link": "https://www.campuspick.com/activity?remind=2026-09-08",
           "writer": "정기 알림",
           "date": "2026.09.08",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "캠퍼스픽 대외활동 게시판 보기",
-          "link": "https://www.campuspick.com/activity?remind=2026-09-01",
-          "writer": "정기 알림",
-          "date": "2026.09.01",
           "relevant": true,
           "matched_dept": null
         }
@@ -4470,6 +4446,14 @@
       "url": "https://starinu.inu.ac.kr/ptfol/comm/board/9527a0c7675872f1058cf3435aa8c4df/index.do",
       "group": "인천대",
       "notices": [
+        {
+          "title": "스타인유 소그룹 공지사항 보기",
+          "link": "https://starinu.inu.ac.kr/ptfol/comm/board/9527a0c7675872f1058cf3435aa8c4df/index.do?remind=2026-12-01",
+          "writer": "정기 알림",
+          "date": "2026.12.01",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "스타인유 소그룹 공지사항 보기",
           "link": "https://starinu.inu.ac.kr/ptfol/comm/board/9527a0c7675872f1058cf3435aa8c4df/index.do?remind=2026-11-24",
