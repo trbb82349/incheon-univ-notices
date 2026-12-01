@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-01 20:39",
+    "last_updated": "2026-12-02 08:07",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -2519,14 +2519,6 @@
           "matched_dept": null
         },
         {
-          "title": "데이터과학과 학생 소모임 BAI 1.5기를 모집",
-          "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/429900/artclView",
-          "writer": "데이터과학과",
-          "date": "2026.09.02",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
           "title": "2026년도 4대폭력 예방교육 실시 안내(~12/31(목)까지)",
           "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/424611/artclView",
           "writer": "데이터과학과",
@@ -2879,14 +2871,6 @@
           "matched_dept": null
         },
         {
-          "title": "[필독/전자사물함] 2026-1학기 전자사물함 반납 및 2026-2학기 신규 배정 안내",
-          "link": "https://lib.inu.ac.kr/library-guide/news/notice/6f7vgl4zkrwylbds",
-          "writer": "김*람",
-          "date": "2026.09.02",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
           "title": "2026년 11월 국내외 전자정보 온라인 이용교육 안내",
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/14182",
           "writer": "조*주",
@@ -3027,14 +3011,6 @@
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/13971",
           "writer": "조*주",
           "date": "2026.09.04",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[필독/전자사물함] 2026-1학기 전자사물함 반납 및 2026-2학기 신규 배정 안내",
-          "link": "https://lib.inu.ac.kr/library-guide/news/notice/13934",
-          "writer": "김*람",
-          "date": "2026.09.02",
           "relevant": true,
           "matched_dept": null
         }
@@ -3568,6 +3544,14 @@
       "notices": [
         {
           "title": "에타 동아리/학회 보기",
+          "link": "https://everytime.kr/418891?remind=2026-12-02",
+          "writer": "정기 알림",
+          "date": "2026.12.02",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "에타 동아리/학회 보기",
           "link": "https://everytime.kr/418891?remind=2026-11-28",
           "writer": "정기 알림",
           "date": "2026.11.28",
@@ -3763,14 +3747,6 @@
           "link": "https://everytime.kr/418891?remind=2026-09-05",
           "writer": "정기 알림",
           "date": "2026.09.05",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "에타 동아리/학회 보기",
-          "link": "https://everytime.kr/418891?remind=2026-09-02",
-          "writer": "정기 알림",
-          "date": "2026.09.02",
           "relevant": true,
           "matched_dept": null
         }
@@ -4112,6 +4088,14 @@
       "notices": [
         {
           "title": "캠퍼스픽 교육 게시판 보기",
+          "link": "https://www.campuspick.com/education?remind=2026-12-02",
+          "writer": "정기 알림",
+          "date": "2026.12.02",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "캠퍼스픽 교육 게시판 보기",
           "link": "https://www.campuspick.com/education?remind=2026-11-25",
           "writer": "정기 알림",
           "date": "2026.11.25",
@@ -4203,14 +4187,6 @@
           "link": "https://www.campuspick.com/education?remind=2026-09-09",
           "writer": "정기 알림",
           "date": "2026.09.09",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "캠퍼스픽 교육 게시판 보기",
-          "link": "https://www.campuspick.com/education?remind=2026-09-02",
-          "writer": "정기 알림",
-          "date": "2026.09.02",
           "relevant": true,
           "matched_dept": null
         }
@@ -4427,14 +4403,6 @@
           "link": "https://starinu.inu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do?paginationInfo.currentPageNo=1&sort=0001&chkAblyCount=0&vshOrgid=&vshOrgzNm=&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&searchValue=&yuCoreAblyCdList=0000&eduFrDt=&eduToDt=?remind=2026-09-03",
           "writer": "정기 알림",
           "date": "2026.09.03",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "교내비교과 보기",
-          "link": "https://starinu.inu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do?paginationInfo.currentPageNo=1&sort=0001&chkAblyCount=0&vshOrgid=&vshOrgzNm=&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&searchValue=&yuCoreAblyCdList=0000&eduFrDt=&eduToDt=?remind=2026-09-02",
-          "writer": "정기 알림",
-          "date": "2026.09.02",
           "relevant": true,
           "matched_dept": null
         }
