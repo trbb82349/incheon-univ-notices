@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-01 08:07",
+    "last_updated": "2026-12-01 20:39",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,14 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "[교외장학] 2027년 협성문화재단 협성장학생 선발 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/433942/artclView",
+          "writer": "학생지원과",
+          "date": "2026.12.01",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "「인천대학교 8경 공모전」 결과 안내",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/433910/artclView",
@@ -2402,14 +2410,6 @@
           "title": "2026년 제8차 인천대학교 계약직원(대체사무원) 채용 공고",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/430694/artclView",
           "writer": "인력개발과",
-          "date": "2026.09.17",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[국제교류과] 미국 내 엔지니어링 기업 유급인턴 모집안내(~10.09.까지)",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/430690/artclView",
-          "writer": "국제교류과",
           "date": "2026.09.17",
           "relevant": true,
           "matched_dept": null
