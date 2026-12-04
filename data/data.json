@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-04 20:29",
+    "last_updated": "2026-12-05 08:07",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -3544,6 +3544,14 @@
       "notices": [
         {
           "title": "에타 동아리/학회 보기",
+          "link": "https://everytime.kr/418891?remind=2026-12-05",
+          "writer": "정기 알림",
+          "date": "2026.12.05",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "에타 동아리/학회 보기",
           "link": "https://everytime.kr/418891?remind=2026-12-02",
           "writer": "정기 알림",
           "date": "2026.12.02",
@@ -3739,14 +3747,6 @@
           "link": "https://everytime.kr/418891?remind=2026-09-09",
           "writer": "정기 알림",
           "date": "2026.09.09",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "에타 동아리/학회 보기",
-          "link": "https://everytime.kr/418891?remind=2026-09-05",
-          "writer": "정기 알림",
-          "date": "2026.09.05",
           "relevant": true,
           "matched_dept": null
         }
