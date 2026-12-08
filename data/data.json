@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-08 17:06",
+    "last_updated": "2026-12-09 08:07",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,14 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "[동북아국제통상물류학부]2026-2학기 교내봉사장학생 추가 선발 결과 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434385/artclView",
+          "writer": "동북아국제통상물류학부",
+          "date": "2026.12.08",
+          "relevant": false,
+          "matched_dept": "동북아국제통상물류학부"
+        },
         {
           "title": "[학산도서관] 2026학년도 2학기 교내봉사장학생 추가모집 안내(~12/15)",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/434374/artclView",
@@ -2405,14 +2413,6 @@
           "date": "2026.09.28",
           "relevant": true,
           "matched_dept": null
-        },
-        {
-          "title": "[학산도서관] 2026학년도 2학기 국가근로장학생 추가 모집 안내(~10/5)",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431057/artclView",
-          "writer": "학술정보과",
-          "date": "2026.09.28",
-          "relevant": true,
-          "matched_dept": null
         }
       ],
       "error": null
@@ -2422,6 +2422,14 @@
       "url": "https://datascience.inu.ac.kr/bbs/datascience/1825/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "[RISE 사업단] INU GenAI 아카데미(생성형 AI 활용능력 전문가 교육과정) 신청",
+          "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/434394/artclView",
+          "writer": "데이터과학과",
+          "date": "2026.12.09",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "[앵커(RISE)사업단] 초광역 피지컬 AI 해커톤 참가자 모집",
           "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/434097/artclView",
@@ -3480,6 +3488,14 @@
       "notices": [
         {
           "title": "에타 동아리/학회 보기",
+          "link": "https://everytime.kr/418891?remind=2026-12-09",
+          "writer": "정기 알림",
+          "date": "2026.12.09",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "에타 동아리/학회 보기",
           "link": "https://everytime.kr/418891?remind=2026-12-05",
           "writer": "정기 알림",
           "date": "2026.12.05",
@@ -3675,14 +3691,6 @@
           "link": "https://everytime.kr/418891?remind=2026-09-12",
           "writer": "정기 알림",
           "date": "2026.09.12",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "에타 동아리/학회 보기",
-          "link": "https://everytime.kr/418891?remind=2026-09-09",
-          "writer": "정기 알림",
-          "date": "2026.09.09",
           "relevant": true,
           "matched_dept": null
         }
@@ -4024,6 +4032,14 @@
       "notices": [
         {
           "title": "캠퍼스픽 교육 게시판 보기",
+          "link": "https://www.campuspick.com/education?remind=2026-12-09",
+          "writer": "정기 알림",
+          "date": "2026.12.09",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "캠퍼스픽 교육 게시판 보기",
           "link": "https://www.campuspick.com/education?remind=2026-12-02",
           "writer": "정기 알림",
           "date": "2026.12.02",
@@ -4115,14 +4131,6 @@
           "link": "https://www.campuspick.com/education?remind=2026-09-16",
           "writer": "정기 알림",
           "date": "2026.09.16",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "캠퍼스픽 교육 게시판 보기",
-          "link": "https://www.campuspick.com/education?remind=2026-09-09",
-          "writer": "정기 알림",
-          "date": "2026.09.09",
           "relevant": true,
           "matched_dept": null
         }
