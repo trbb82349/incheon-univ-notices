@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-09 08:07",
+    "last_updated": "2026-12-09 16:36",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,30 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "[생협] 2026-2학기 국가근로장학생 추가모집 선발결과 안내(식당)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434422/artclView",
+          "writer": "소비자생활협동조합",
+          "date": "2026.12.09",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[공학교육혁신센터] 2026 창의적 종합설계 경진대회 수상팀 워크숍 모집 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434419/artclView",
+          "writer": "공학교육혁신센터",
+          "date": "2026.12.09",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[공자학원] 26-2학기 국가근로장학생 추가 모집 안내(~12/15[화] 11:00까지)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434414/artclView",
+          "writer": "공자학원",
+          "date": "2026.12.09",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "[동북아국제통상물류학부]2026-2학기 교내봉사장학생 추가 선발 결과 안내",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/434385/artclView",
@@ -2389,30 +2413,6 @@
           "date": "2026.09.29",
           "relevant": true,
           "matched_dept": null
-        },
-        {
-          "title": "[인천대학교 산학협력단] 대체인력(기간제 직원) 채용 (~2026.10.11. )",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431072/artclView",
-          "writer": "산학협력단",
-          "date": "2026.09.29",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[앵커(RISE)] 2026년 「초광역 산학협력 기술혁신개발과제 2차」 시행 공고",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431063/artclView",
-          "writer": "앵커(RISE) 사업단",
-          "date": "2026.09.28",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[총 400만원 상당 상품·총장상] 2026학년도 2학기 유니 기획 공모전 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431060/artclView",
-          "writer": "학생지원과",
-          "date": "2026.09.28",
-          "relevant": true,
-          "matched_dept": null
         }
       ],
       "error": null
@@ -2422,6 +2422,22 @@
       "url": "https://datascience.inu.ac.kr/bbs/datascience/1825/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "2026-2학기 기말강의평가 실시 안내",
+          "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/434401/artclView",
+          "writer": "데이터과학과",
+          "date": "2026.12.09",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "2026학년도 2학기 재학생 교육만족도 조사 실시 안내",
+          "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/434399/artclView",
+          "writer": "데이터과학과",
+          "date": "2026.12.09",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "[RISE 사업단] INU GenAI 아카데미(생성형 AI 활용능력 전문가 교육과정) 신청",
           "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/434394/artclView",
