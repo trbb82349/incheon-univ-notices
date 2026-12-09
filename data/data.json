@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-09 16:36",
+    "last_updated": "2026-12-10 08:07",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -2863,14 +2863,6 @@
           "matched_dept": null
         },
         {
-          "title": "[전자사물함] 전자사물함 위 개인물품 정리 안내",
-          "link": "https://lib.inu.ac.kr/library-guide/news/notice/lbqi69mqptwuu23v",
-          "writer": "김*람",
-          "date": "2026.09.10",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
           "title": "2026년 11월 국내외 전자정보 온라인 이용교육 안내",
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/14182",
           "writer": "조*주",
@@ -2963,14 +2955,6 @@
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/14039",
           "writer": "김*호",
           "date": "2026.09.14",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[전자사물함] 전자사물함 위 개인물품 정리 안내",
-          "link": "https://lib.inu.ac.kr/library-guide/news/notice/14022",
-          "writer": "김*람",
-          "date": "2026.09.10",
           "relevant": true,
           "matched_dept": null
         }
@@ -3070,6 +3054,14 @@
       "url": "https://everytime.kr/259118",
       "group": "인천대",
       "notices": [
+        {
+          "title": "에타 정보게시판 보기",
+          "link": "https://everytime.kr/259118?remind=2026-12-10",
+          "writer": "정기 알림",
+          "date": "2026.12.10",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "에타 정보게시판 보기",
           "link": "https://everytime.kr/259118?remind=2026-12-07",
@@ -3267,14 +3259,6 @@
           "link": "https://everytime.kr/259118?remind=2026-09-14",
           "writer": "정기 알림",
           "date": "2026.09.14",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "에타 정보게시판 보기",
-          "link": "https://everytime.kr/259118?remind=2026-09-10",
-          "writer": "정기 알림",
-          "date": "2026.09.10",
           "relevant": true,
           "matched_dept": null
         }
@@ -3720,6 +3704,14 @@
       "notices": [
         {
           "title": "캠퍼스픽 공모전 게시판 보기",
+          "link": "https://www.campuspick.com/contest?remind=2026-12-10",
+          "writer": "정기 알림",
+          "date": "2026.12.10",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "캠퍼스픽 공모전 게시판 보기",
           "link": "https://www.campuspick.com/contest?remind=2026-12-07",
           "writer": "정기 알림",
           "date": "2026.12.07",
@@ -3915,14 +3907,6 @@
           "link": "https://www.campuspick.com/contest?remind=2026-09-14",
           "writer": "정기 알림",
           "date": "2026.09.14",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "캠퍼스픽 공모전 게시판 보기",
-          "link": "https://www.campuspick.com/contest?remind=2026-09-10",
-          "writer": "정기 알림",
-          "date": "2026.09.10",
           "relevant": true,
           "matched_dept": null
         }
@@ -4160,6 +4144,14 @@
       "notices": [
         {
           "title": "교내비교과 보기",
+          "link": "https://starinu.inu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do?paginationInfo.currentPageNo=1&sort=0001&chkAblyCount=0&vshOrgid=&vshOrgzNm=&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&searchValue=&yuCoreAblyCdList=0000&eduFrDt=&eduToDt=?remind=2026-12-10",
+          "writer": "정기 알림",
+          "date": "2026.12.10",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "교내비교과 보기",
           "link": "https://starinu.inu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do?paginationInfo.currentPageNo=1&sort=0001&chkAblyCount=0&vshOrgid=&vshOrgzNm=&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&searchValue=&yuCoreAblyCdList=0000&eduFrDt=&eduToDt=?remind=2026-12-07",
           "writer": "정기 알림",
           "date": "2026.12.07",
@@ -4355,14 +4347,6 @@
           "link": "https://starinu.inu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do?paginationInfo.currentPageNo=1&sort=0001&chkAblyCount=0&vshOrgid=&vshOrgzNm=&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&searchValue=&yuCoreAblyCdList=0000&eduFrDt=&eduToDt=?remind=2026-09-14",
           "writer": "정기 알림",
           "date": "2026.09.14",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "교내비교과 보기",
-          "link": "https://starinu.inu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do?paginationInfo.currentPageNo=1&sort=0001&chkAblyCount=0&vshOrgid=&vshOrgzNm=&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&_planBigCdList=on&searchValue=&yuCoreAblyCdList=0000&eduFrDt=&eduToDt=?remind=2026-09-10",
-          "writer": "정기 알림",
-          "date": "2026.09.10",
           "relevant": true,
           "matched_dept": null
         }
