@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-10 20:12",
+    "last_updated": "2026-12-11 08:07",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -2543,14 +2543,6 @@
           "matched_dept": null
         },
         {
-          "title": "2026년 2학기 담임교수 면담 신청 및 일정 안내 (12/14일 (월) 18시 신청 마감",
-          "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/430398/artclView",
-          "writer": "데이터과학과",
-          "date": "2026.09.11",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
           "title": "2026년도 4대폭력 예방교육 실시 안내(~12/31(목)까지)",
           "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/424611/artclView",
           "writer": "데이터과학과",
@@ -3272,6 +3264,14 @@
       "notices": [
         {
           "title": "에타 홍보게시판 보기",
+          "link": "https://everytime.kr/367564?remind=2026-12-11",
+          "writer": "정기 알림",
+          "date": "2026.12.11",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "에타 홍보게시판 보기",
           "link": "https://everytime.kr/367564?remind=2026-12-08",
           "writer": "정기 알림",
           "date": "2026.12.08",
@@ -3467,14 +3467,6 @@
           "link": "https://everytime.kr/367564?remind=2026-09-15",
           "writer": "정기 알림",
           "date": "2026.09.15",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "에타 홍보게시판 보기",
-          "link": "https://everytime.kr/367564?remind=2026-09-11",
-          "writer": "정기 알림",
-          "date": "2026.09.11",
           "relevant": true,
           "matched_dept": null
         }
