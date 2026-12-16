@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-16 08:07",
+    "last_updated": "2026-12-16 19:09",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,86 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "2027년 2월(2026학년도 전기) 졸업예정자 대상 부전공 졸업연기 신청 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434835/artclView",
+          "writer": "학사과",
+          "date": "2026.12.16",
+          "relevant": false,
+          "matched_dept": "부전공"
+        },
+        {
+          "title": "[공자학원] 26-2학기 국가근로장학생 추가 모집 결과 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434792/artclView",
+          "writer": "공자학원",
+          "date": "2026.12.16",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[총무과] 2026-2학기 동계방학 총무과 교내봉사장학생 선발 공고 (~12/23까지)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434773/artclView",
+          "writer": "총무과",
+          "date": "2026.12.16",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[기초교육원] 2026 동계 비전공자 AI/SW 방학특강 참여학생 모집 안내 ( ~ 12/28 (월)13:00까지)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434772/artclView",
+          "writer": "기초교육과",
+          "date": "2026.12.16",
+          "relevant": false,
+          "matched_dept": "비전공"
+        },
+        {
+          "title": "[교외 16개 근로지, 35명] 2026-2학기 동계방학 국가근로장학생 선발 안내 [~12.21.(월)]",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434769/artclView",
+          "writer": "학생지원과",
+          "date": "2026.12.16",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "2026년 인천대학교 「앵커전략추진단」산하 사업단 전담직원 채용 공고",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434764/artclView",
+          "writer": "RISE전략과",
+          "date": "2026.12.16",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[중국학술원] 2026-2학기 동계방학기간 교내 봉사장학생 선발 결과 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434760/artclView",
+          "writer": "중국학술원",
+          "date": "2026.12.16",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[해운항만물류전문인력양성사업단] 2027년 상빈기 KOTRA 해외무역관 현장실습제도 추천 학생 선발 공고",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434743/artclView",
+          "writer": "동북아국제통상물류학부",
+          "date": "2026.12.16",
+          "relevant": false,
+          "matched_dept": "동북아국제통상물류학부"
+        },
+        {
+          "title": "[교외장학] 2027년 DB김준기문화재단 '드림리더 장학생'(4기) 모집 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434739/artclView",
+          "writer": "학생지원과",
+          "date": "2026.12.16",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "2026년도 인천대학교 연구전략혁신과 재정지원사업 분야 박사급연구원 채용 공고(재공고)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434735/artclView",
+          "writer": "연구전략혁신과",
+          "date": "2026.12.16",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "2027학년도 1학기 기숙사생 선발 안내",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/434715/artclView",
@@ -2333,86 +2413,6 @@
           "date": "2026.10.07",
           "relevant": false,
           "matched_dept": "수학과"
-        },
-        {
-          "title": "[기초교육원] 2026-2학기 글쓰기 클리닉 신청 안내 (~12.24. 목)",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431475/artclView",
-          "writer": "기초교육과",
-          "date": "2026.10.07",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "제27기 인천대학교 학생 홍보대사 드림이 모집 공고(~10/30)",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431443/artclView",
-          "writer": "홍보과",
-          "date": "2026.10.07",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[학산도서관] 2026-2학기 국가근로장학생 추가모집 선발결과",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431419/artclView",
-          "writer": "학술정보과",
-          "date": "2026.10.06",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[교외장학] 2027년도 아산사회복지재단 의생명과학분야 대학 장학생 선발 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431400/artclView",
-          "writer": "학생지원과",
-          "date": "2026.10.06",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[학생지원과] 2026-2학기 교내봉사장학생(디자인) 추가 선발 결과 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431397/artclView",
-          "writer": "학생지원과",
-          "date": "2026.10.06",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[교외장학] 2027년도 대산농촌재단 장학생 선발 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431395/artclView",
-          "writer": "학생지원과",
-          "date": "2026.10.06",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[교외장학] 2027년도 아산사회복지재단 북한이탈청소년 장학생 선발 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431394/artclView",
-          "writer": "학생지원과",
-          "date": "2026.10.06",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[인문학연구소]인문학연구소가 쏜다쏜다쏜다! <책 선물 이벤트> 당첨자 및 도서수령 안내(~11/3)",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431386/artclView",
-          "writer": "인문학연구소",
-          "date": "2026.10.06",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "2026년 인천광역시 청소년프로젝트팀 시민 참여형 시연보고회(2026년 10월 10일(토))",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431385/artclView",
-          "writer": "정보통신공학과",
-          "date": "2026.10.06",
-          "relevant": false,
-          "matched_dept": "정보통신공학과"
-        },
-        {
-          "title": "2026-2학기 중간고사 시험기간 「천원의 저녁밥」 사업 안내(10/12(월)~16(금))",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431381/artclView",
-          "writer": "학생지원과",
-          "date": "2026.10.06",
-          "relevant": true,
-          "matched_dept": null
         }
       ],
       "error": null
@@ -2599,7 +2599,7 @@
           "matched_dept": null
         }
       ],
-      "error": null
+      "error": "HTTPSConnectionPool(host='datascience.inu.ac.kr', port=443): Max retries exceeded with url: /bbs/datascience/1829/artclList.do?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='datascience.inu.ac.kr', port=443) at 0x7d0f6b44d290>, 'Connection to datascience.inu.ac.kr timed out. (connect timeout=15)'))"
     },
     {
       "name": "학산도서관 공지사항",
