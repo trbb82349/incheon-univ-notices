@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-18 08:07",
+    "last_updated": "2026-12-18 11:02",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,22 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "[평생교육원 교학과]2026년 제5차 인천대학교 평생교육원  박사급연구원 채용 공고",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434973/artclView",
+          "writer": "평생교육원 교학과",
+          "date": "2026.12.18",
+          "relevant": false,
+          "matched_dept": "교학과"
+        },
+        {
+          "title": "[시설관리과] 2026-2학기 국가근로장학생(추가) 선발 결과 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/434966/artclView",
+          "writer": "시설관리과",
+          "date": "2026.12.18",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "겨울계절학기 대학수학(1) ,(2) 튜터시간표(5호관 106.107호)",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/434961/artclView",
@@ -2395,22 +2411,6 @@
           "link": "https://www.inu.ac.kr/bbs/inu/2006/431595/artclView",
           "writer": "소비자생활협동조합",
           "date": "2026.10.12",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[학산도서관] 2026학년도 2학기 국가근로장학생 추가 모집 안내(~10/18)",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431585/artclView",
-          "writer": "학술정보과",
-          "date": "2026.10.08",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "IFEZ 스마트시티 시민참여형 리빙랩 기술체험형 시민연구원 모집",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431576/artclView",
-          "writer": "학생지원과",
-          "date": "2026.10.08",
           "relevant": true,
           "matched_dept": null
         }
