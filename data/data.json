@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-21 10:57",
+    "last_updated": "2026-12-22 08:07",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,46 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "[자연과학대학]2026-2학기 교내봉사장학생 모집 결과 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435071/artclView",
+          "writer": "자연과학대학",
+          "date": "2026.12.21",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[국제지원과] 2026학년도 동계방학 외국인 유학생 역량 강화 멘토링 참가자 모집",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435069/artclView",
+          "writer": "국제지원과",
+          "date": "2026.12.21",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[동북아국제통상물류학부 행정실]2026-2학기 교내봉사장학생 추가 모집(~ 12/28까지)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435060/artclView",
+          "writer": "동북아국제통상물류학부 행정실",
+          "date": "2026.12.21",
+          "relevant": false,
+          "matched_dept": "동북아국제통상물류학부"
+        },
+        {
+          "title": "[국가2] 2026-2학기 국가장학금 Ⅱ유형 지급 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435054/artclView",
+          "writer": "학생지원과",
+          "date": "2026.12.21",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[대학생활상담센터] 겨울방학 심리 레스토랑(심리검사 프로그램/메타버스 해석상담) 안내",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435052/artclView",
+          "writer": "대학생활지원과",
+          "date": "2026.12.21",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "2026년도 2학기 창업인재지원금 안내(~27.01.03(일)까지 신청)",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/435040/artclView",
@@ -2373,46 +2413,6 @@
           "date": "2026.10.13",
           "relevant": true,
           "matched_dept": null
-        },
-        {
-          "title": "[평생교육원] K-컬처 창작:자담(談) 5인 연사 온·오프라인 특강 무료 참가 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431673/artclView",
-          "writer": "평생교육원 교학과",
-          "date": "2026.10.12",
-          "relevant": false,
-          "matched_dept": "교학과"
-        },
-        {
-          "title": "[사회봉사] 부평구청소년수련관  2026 청소년특성화교실 <부평 잡(job)아라! 시즌3> 모니터링단 모집",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431670/artclView",
-          "writer": "대학생활지원과",
-          "date": "2026.10.12",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[교외장학] 2026년 하반기 은평구민장학재단 장학생 선발 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431657/artclView",
-          "writer": "학생지원과",
-          "date": "2026.10.12",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[사회봉사] <홍보대사(이정현 배우)와 함께하는 '정스토랑, 따뜻한 밥상'> 자원봉사자 모집",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431652/artclView",
-          "writer": "대학생활지원과",
-          "date": "2026.10.12",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "2026년 인천대학교 대학혁신사업단 기간제 계약직원 채용(2차) 공고",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431649/artclView",
-          "writer": "대학혁신사업과",
-          "date": "2026.10.12",
-          "relevant": true,
-          "matched_dept": null
         }
       ],
       "error": null
@@ -2606,6 +2606,22 @@
       "url": "https://lib.inu.ac.kr/library-guide/news/notice?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "2026.12.25.(금) 성탄절, 2027. 1. 1.(금) 신정 학산도서관 휴관 안내",
+          "link": "https://lib.inu.ac.kr/library-guide/news/notice/eaenklehh8y1qhka",
+          "writer": "사*실",
+          "date": "2026.12.21",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "이룸관 개인학습캐럴(1-2월) <대학원생> 이용 신청 안내",
+          "link": "https://lib.inu.ac.kr/library-guide/news/notice/91nej7d7xxxteav2",
+          "writer": "조*주",
+          "date": "2026.12.21",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "「제물포, 대학도서관을 만나다」 행사 안내",
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/79w51397dut3lbyy",
@@ -2863,14 +2879,6 @@
           "matched_dept": null
         },
         {
-          "title": "추석연휴기간 도서관 휴관 안내[9.24.(목) ~ 9.27.(일)]",
-          "link": "https://lib.inu.ac.kr/library-guide/news/notice/bimrdq4c049vl06f",
-          "writer": "김*준",
-          "date": "2026.09.22",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
           "title": "2026년 11월 국내외 전자정보 온라인 이용교육 안내",
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/14182",
           "writer": "조*주",
@@ -2939,14 +2947,6 @@
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/14094",
           "writer": "김*호",
           "date": "2026.09.28",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "추석연휴기간 도서관 휴관 안내[9.24.(목) ~ 9.27.(일)]",
-          "link": "https://lib.inu.ac.kr/library-guide/news/notice/14085",
-          "writer": "김*준",
-          "date": "2026.09.22",
           "relevant": true,
           "matched_dept": null
         }
@@ -3264,6 +3264,14 @@
       "notices": [
         {
           "title": "에타 홍보게시판 보기",
+          "link": "https://everytime.kr/367564?remind=2026-12-22",
+          "writer": "정기 알림",
+          "date": "2026.12.22",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "에타 홍보게시판 보기",
           "link": "https://everytime.kr/367564?remind=2026-12-18",
           "writer": "정기 알림",
           "date": "2026.12.18",
@@ -3459,14 +3467,6 @@
           "link": "https://everytime.kr/367564?remind=2026-09-25",
           "writer": "정기 알림",
           "date": "2026.09.25",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "에타 홍보게시판 보기",
-          "link": "https://everytime.kr/367564?remind=2026-09-22",
-          "writer": "정기 알림",
-          "date": "2026.09.22",
           "relevant": true,
           "matched_dept": null
         }
@@ -3912,6 +3912,14 @@
       "notices": [
         {
           "title": "캠퍼스픽 대외활동 게시판 보기",
+          "link": "https://www.campuspick.com/activity?remind=2026-12-22",
+          "writer": "정기 알림",
+          "date": "2026.12.22",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "캠퍼스픽 대외활동 게시판 보기",
           "link": "https://www.campuspick.com/activity?remind=2026-12-15",
           "writer": "정기 알림",
           "date": "2026.12.15",
@@ -4003,14 +4011,6 @@
           "link": "https://www.campuspick.com/activity?remind=2026-09-29",
           "writer": "정기 알림",
           "date": "2026.09.29",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "캠퍼스픽 대외활동 게시판 보기",
-          "link": "https://www.campuspick.com/activity?remind=2026-09-22",
-          "writer": "정기 알림",
-          "date": "2026.09.22",
           "relevant": true,
           "matched_dept": null
         }
@@ -4350,6 +4350,14 @@
       "url": "https://starinu.inu.ac.kr/ptfol/comm/board/9527a0c7675872f1058cf3435aa8c4df/index.do",
       "group": "인천대",
       "notices": [
+        {
+          "title": "스타인유 소그룹 공지사항 보기",
+          "link": "https://starinu.inu.ac.kr/ptfol/comm/board/9527a0c7675872f1058cf3435aa8c4df/index.do?remind=2026-12-22",
+          "writer": "정기 알림",
+          "date": "2026.12.22",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "스타인유 소그룹 공지사항 보기",
           "link": "https://starinu.inu.ac.kr/ptfol/comm/board/9527a0c7675872f1058cf3435aa8c4df/index.do?remind=2026-12-15",
