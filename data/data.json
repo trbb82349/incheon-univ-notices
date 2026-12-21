@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-21 08:07",
+    "last_updated": "2026-12-21 10:57",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,30 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "2026년도 2학기 창업인재지원금 안내(~27.01.03(일)까지 신청)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435040/artclView",
+          "writer": "창업지원단",
+          "date": "2026.12.21",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "인천대학교 2027년 스포츠센터 운영․관리 수탁자 모집공고(~27. 1. 31.)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435039/artclView",
+          "writer": "체육진흥원",
+          "date": "2026.12.21",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[학산도서관] 2026학년도 2학기 국가근로장학생 추가 모집 안내(~12/28)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435019/artclView",
+          "writer": "학술정보과",
+          "date": "2026.12.21",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "[생협] 2026-2학기 국가근로장학생 추가모집 선발결과 안내",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/435006/artclView",
@@ -2386,30 +2410,6 @@
           "title": "2026년 인천대학교 대학혁신사업단 기간제 계약직원 채용(2차) 공고",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/431649/artclView",
           "writer": "대학혁신사업과",
-          "date": "2026.10.12",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "2026-2학기 국가근로장학금 일반유형 추가신청기간 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431648/artclView",
-          "writer": "학생지원과",
-          "date": "2026.10.12",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[국제교류과] 2026 동계방학 필리핀 단기어학연수 참가자 모집(2026. 10. 16.(금) 13:00까지)",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431622/artclView",
-          "writer": "국제교류과",
-          "date": "2026.10.12",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[한국어촌어항공단] 청년 어촌창업 아이디어 공모전",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431614/artclView",
-          "writer": "학생지원과",
           "date": "2026.10.12",
           "relevant": true,
           "matched_dept": null
