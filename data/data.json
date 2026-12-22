@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-22 12:46",
+    "last_updated": "2026-12-23 08:07",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,14 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "HUSS 포용사회사업단 2026년도 동계방학 국가근로장학생 선발 결과",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435102/artclView",
+          "writer": "HUSS포용사회이니셔티브학부",
+          "date": "2026.12.22",
+          "relevant": false,
+          "matched_dept": "포용사회이니셔티브학부"
+        },
         {
           "title": "[자연과학대학]2026-2학기 교내봉사장학생 모집 결과 안내",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/435071/artclView",
@@ -2405,14 +2413,6 @@
           "date": "2026.10.13",
           "relevant": true,
           "matched_dept": null
-        },
-        {
-          "title": "[생협] 2026-2학기 국가근로장학생 추가모집 선발결과 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431674/artclView",
-          "writer": "소비자생활협동조합",
-          "date": "2026.10.13",
-          "relevant": true,
-          "matched_dept": null
         }
       ],
       "error": null
@@ -3480,6 +3480,14 @@
       "notices": [
         {
           "title": "에타 동아리/학회 보기",
+          "link": "https://everytime.kr/418891?remind=2026-12-23",
+          "writer": "정기 알림",
+          "date": "2026.12.23",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "에타 동아리/학회 보기",
           "link": "https://everytime.kr/418891?remind=2026-12-19",
           "writer": "정기 알림",
           "date": "2026.12.19",
@@ -3675,14 +3683,6 @@
           "link": "https://everytime.kr/418891?remind=2026-09-26",
           "writer": "정기 알림",
           "date": "2026.09.26",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "에타 동아리/학회 보기",
-          "link": "https://everytime.kr/418891?remind=2026-09-23",
-          "writer": "정기 알림",
-          "date": "2026.09.23",
           "relevant": true,
           "matched_dept": null
         }
@@ -4024,6 +4024,14 @@
       "notices": [
         {
           "title": "캠퍼스픽 교육 게시판 보기",
+          "link": "https://www.campuspick.com/education?remind=2026-12-23",
+          "writer": "정기 알림",
+          "date": "2026.12.23",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "캠퍼스픽 교육 게시판 보기",
           "link": "https://www.campuspick.com/education?remind=2026-12-16",
           "writer": "정기 알림",
           "date": "2026.12.16",
@@ -4115,14 +4123,6 @@
           "link": "https://www.campuspick.com/education?remind=2026-09-30",
           "writer": "정기 알림",
           "date": "2026.09.30",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "캠퍼스픽 교육 게시판 보기",
-          "link": "https://www.campuspick.com/education?remind=2026-09-23",
-          "writer": "정기 알림",
-          "date": "2026.09.23",
           "relevant": true,
           "matched_dept": null
         }
