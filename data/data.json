@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-23 08:07",
+    "last_updated": "2026-12-23 12:14",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,22 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "2026년 인천대학교 도시공학과 조교 대체인력 채용 공고(~1/8)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435111/artclView",
+          "writer": "도시공학과",
+          "date": "2026.12.23",
+          "relevant": false,
+          "matched_dept": "도시공학과"
+        },
+        {
+          "title": "[학생지원과] 2026학년도 동계방학 국가근로장학생(사무실) 모집 안내(~12/28(월)까지)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435109/artclView",
+          "writer": "학생지원과",
+          "date": "2026.12.23",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "HUSS 포용사회사업단 2026년도 동계방학 국가근로장학생 선발 결과",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/435102/artclView",
@@ -2397,22 +2413,6 @@
           "date": "2026.10.13",
           "relevant": true,
           "matched_dept": null
-        },
-        {
-          "title": "2026학년도 동계 계절학기 충북대학교 학점교류 안내(~10. 20.(화) 17:00)",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431709/artclView",
-          "writer": "학사과",
-          "date": "2026.10.13",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[평생교육원] 인천의 섬과 바다, 그리고 환경을 위한 해양정화활동 참여자 모집",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/431679/artclView",
-          "writer": "사회봉사센터",
-          "date": "2026.10.13",
-          "relevant": true,
-          "matched_dept": null
         }
       ],
       "error": null
@@ -2606,6 +2606,14 @@
       "url": "https://lib.inu.ac.kr/library-guide/news/notice?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "전자사물함 서버 교체 작업에 따른 일시 이용 중단 안내 (12/28)",
+          "link": "https://lib.inu.ac.kr/library-guide/news/notice/fs0yfowily6wm7e2",
+          "writer": "김*람",
+          "date": "2026.12.23",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "2026.12.25.(금) 성탄절, 2027. 1. 1.(금) 신정 학산도서관 휴관 안내",
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/eaenklehh8y1qhka",
