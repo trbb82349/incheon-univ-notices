@@ -555,6 +555,10 @@ def build():
     error_parts = []
     all_notices = []
     for site in data["sites"]:
+        # 일시 중지된 곳(collect.py의 PAUSE_VALUES 참고)은 data.json에 기록만 남아 있고
+        # 화면 목록에는 안 보인다.
+        if site.get("paused"):
+            continue
         if site.get("error"):
             error_parts.append(f"<p class='error'>{html.escape(site['name'])} 수집 실패: {html.escape(site['error'])}</p>")
             continue
@@ -576,7 +580,8 @@ def build():
         for tab_id, label in TAB_LABELS
     )
 
-    source_items_html = build_source_items_html(data["sites"])
+    # 출처 패널: pause가 "hidden"인 곳만 빼고, "source_only"는 정보 제공용으로 남긴다.
+    source_items_html = build_source_items_html([s for s in data["sites"] if s.get("paused") != "hidden"])
 
     favicon = "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💙</text></svg>"
 

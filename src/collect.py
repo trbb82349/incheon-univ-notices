@@ -83,8 +83,45 @@ def load_reminders():
         weekdays = {
             WEEKDAY_KO[w.strip()] for w in row["weekdays"].split(",") if w.strip() in WEEKDAY_KO
         }
-        reminders.append({"name": row["name"].strip(), "url": row["url"].strip(), "weekdays": weekdays})
+        reminders.append(
+            {
+                "name": row["name"].strip(),
+                "url": row["url"].strip(),
+                "weekdays": weekdays,
+                "pause": get_pause(row),
+            }
+        )
     return reminders
+
+
+# CSV의 pause 칸 값. 비어 있으면 평소처럼 동작한다.
+#   source_only: 일시 중지 - 수집/알림 카드 생성을 멈추고 화면 목록에서도 숨기지만,
+#                "출처" 패널에는 정보 제공용으로 링크를 남긴다.
+#   hidden:      일시 중지 - 위와 같고, "출처" 패널에서도 숨긴다.
+# 일시 중지된 곳의 기존 공지는 data.json에 그대로 얼려 둔다(새로 수집도, 90일 삭제도 안 함).
+# pause 칸을 다시 비우면 다음 실행부터 원래대로 돌아오고, 얼려 둔 기록에서 증분 수집이 이어진다.
+PAUSE_VALUES = {"source_only", "hidden"}
+
+
+def get_pause(row):
+    value = (row.get("pause") or "").strip()
+    if value and value not in PAUSE_VALUES:
+        print(f"  [주의] {row.get('name')}: pause 값 '{value}'를 모름 -> 평소처럼 동작")
+        return None
+    return value or None
+
+
+def frozen_site(name, url, group, existing_site, pause):
+    """일시 중지된 사이트/바로가기: 기존 기록을 손대지 않고 그대로 넘긴다."""
+    print(f"  [일시 중지] {name}: 수집 안 함 (기존 기록 유지, pause={pause})")
+    return {
+        "name": name,
+        "url": url,
+        "group": group,
+        "notices": existing_site["notices"] if existing_site else [],
+        "error": None,
+        "paused": pause,
+    }
 
 
 def build_reminder_notice(reminder, today):
@@ -133,6 +170,9 @@ def collect_reminders(reminders, existing_by_name, today):
     results = []
     for reminder in reminders:
         existing_site = existing_by_name.get(reminder["name"])
+        if reminder["pause"]:
+            results.append(frozen_site(reminder["name"], reminder["url"], "인천대", existing_site, reminder["pause"]))
+            continue
         notices = existing_site["notices"] if existing_site else []
         if today_weekday in reminder["weekdays"]:
             notice = build_reminder_notice(reminder, today)
@@ -492,6 +532,10 @@ def collect_site(site, my_keywords, existing_site, today):
     group = site.get("group", "").strip() or "인천대"
     prev_notices = existing_site["notices"] if existing_site else []
 
+    pause = get_pause(site)
+    if pause:
+        return frozen_site(site["name"], site["url"], group, existing_site, pause)
+
     if parser is None:
         print(f"  [건너뜀] {site['name']}: 등록된 파서가 없음 ({site.get('parser')})")
         return {"name": site["name"], "url": site["url"], "group": group, "notices": prev_notices, "error": "파서 없음"}
@@ -541,7 +585,7 @@ def main():
 
     results = []
     for i, site in enumerate(sites):
-        if i > 0:
+        if i > 0 and not get_pause(site):
             time.sleep(REQUEST_DELAY_SEC)
         results.append(collect_site(site, my_keywords, existing_by_name.get(site["name"]), today))
 
