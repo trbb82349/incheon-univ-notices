@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-30 08:07",
+    "last_updated": "2026-12-30 12:24",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,22 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "[국제교류과] - 2027년 외교부 지방청년인재 재외공관 파견 사업 -  인천시 추천 대상자 선발 계획 홍보(~27.1.12.",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435345/artclView",
+          "writer": "국제교류과",
+          "date": "2026.12.30",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[학산도서관] 2026-2학기 학산도서관 국가근로장학생 추가모집 선발 결과",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435332/artclView",
+          "writer": "학술정보과",
+          "date": "2026.12.30",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "[교내] 2027-1학기 교내장학금(1차) 신청 안내(2027.01.04. 9시 ~ 01.08. 17시)",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/435322/artclView",
@@ -2394,22 +2410,6 @@
           "title": "[창업지원단] 2026 제2회 유니컬쳐 아이디어 챌린지 모집 + 제1회 ART X AI 메이커톤 (~11.22(일)까지)",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/432046/artclView",
           "writer": "창업지원단",
-          "date": "2026.10.20",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[교외장학] 2026년 2학기 거창군 지역출신 대학생(최종학년, 최종 학년 직전 학년 대학생) 등록금 지원신청 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/432040/artclView",
-          "writer": "학생지원과",
-          "date": "2026.10.20",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[교외장학] 2026학년도 하반기 인석장학회 인석장학금 지원신청 안내",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/432039/artclView",
-          "writer": "학생지원과",
           "date": "2026.10.20",
           "relevant": true,
           "matched_dept": null
