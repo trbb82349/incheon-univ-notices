@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-30 12:24",
+    "last_updated": "2026-12-31 08:07",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,22 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "[창업지원단] 2026학년도 동계방학 및 2027학년도 1학기 교내봉사장학생 모집(~1/10(일)까지)",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435392/artclView",
+          "writer": "창업지원단",
+          "date": "2026.12.30",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "2027년도 인천대학교 인문학연구소 박사후과정(Post-Doc) 연구원 채용 공고",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435371/artclView",
+          "writer": "인문학연구소",
+          "date": "2026.12.30",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "[국제교류과] - 2027년 외교부 지방청년인재 재외공관 파견 사업 -  인천시 추천 대상자 선발 계획 홍보(~27.1.12.",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/435345/artclView",
@@ -2394,22 +2410,6 @@
           "title": "2026학년도 동계 계절학기 제주대학교 학점교류 안내(~11. 5.(목) 13:00)",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/432064/artclView",
           "writer": "학사과",
-          "date": "2026.10.20",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "2026학년도 동계 계절학기 한양대학교ERICA 학점교류 안내(~11. 5.(목) 13:00)",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/432063/artclView",
-          "writer": "학사과",
-          "date": "2026.10.20",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "[창업지원단] 2026 제2회 유니컬쳐 아이디어 챌린지 모집 + 제1회 ART X AI 메이커톤 (~11.22(일)까지)",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/432046/artclView",
-          "writer": "창업지원단",
           "date": "2026.10.20",
           "relevant": true,
           "matched_dept": null
