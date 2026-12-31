@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-31 12:34",
+    "last_updated": "2027-01-01 08:07",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -2541,14 +2541,6 @@
           "date": "2026.10.08",
           "relevant": true,
           "matched_dept": null
-        },
-        {
-          "title": "2026년도 4대폭력 예방교육 실시 안내(~12/31(목)까지)",
-          "link": "https://datascience.inu.ac.kr/bbs/datascience/1825/424611/artclView",
-          "writer": "데이터과학과",
-          "date": "2026.05.27",
-          "relevant": true,
-          "matched_dept": null
         }
       ],
       "error": null
@@ -2630,6 +2622,22 @@
       "url": "https://lib.inu.ac.kr/library-guide/news/notice?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "이룸관 개인학습캐럴(1-2월) 이용대상자 알림",
+          "link": "https://lib.inu.ac.kr/library-guide/news/notice/nqa7jndlfcnewvnp",
+          "writer": "조*주",
+          "date": "2026.12.31",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "도서관(중앙관) 자료 이전 및 장서 미세먼지 제거·소독 작업 안내",
+          "link": "https://lib.inu.ac.kr/library-guide/news/notice/3ysdpifizd7spce3",
+          "writer": "이*혁",
+          "date": "2026.12.31",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "전자사물함 신규(테스트) 서버 운영 안내",
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/zeridh4av5ucu44d",
@@ -2895,14 +2903,6 @@
           "matched_dept": null
         },
         {
-          "title": "10.5(월), 10.9.(금) 개천절 대체휴일 및 한글날 학산도서관 휴관 안내",
-          "link": "https://lib.inu.ac.kr/library-guide/news/notice/ol9vsermrmwbte1o",
-          "writer": "김*준",
-          "date": "2026.10.02",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
           "title": "2026년 11월 국내외 전자정보 온라인 이용교육 안내",
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/14182",
           "writer": "조*주",
@@ -2931,14 +2931,6 @@
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/14119",
           "writer": "사*실",
           "date": "2026.10.06",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "10.5(월), 10.9.(금) 개천절 대체휴일 및 한글날 학산도서관 휴관 안내",
-          "link": "https://lib.inu.ac.kr/library-guide/news/notice/14112",
-          "writer": "김*준",
-          "date": "2026.10.02",
           "relevant": true,
           "matched_dept": null
         }
