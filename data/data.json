@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-31 08:07",
+    "last_updated": "2026-12-31 12:34",
     "my_keywords": [
       "경영학부",
       "경영대학",
@@ -14,6 +14,22 @@
       "url": "https://www.inu.ac.kr/bbs/inu/2006/artclList.do?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "[재무회계과] 2026학년도 2학기 교내봉사장학생 추가 모집(2명)[~1/8(금)]",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435411/artclView",
+          "writer": "재무회계과",
+          "date": "2026.12.31",
+          "relevant": true,
+          "matched_dept": null
+        },
+        {
+          "title": "[동북아국제통상물류학부 행정실]2026-2학기 교내봉사장학생 추가 모집 선발 결과",
+          "link": "https://www.inu.ac.kr/bbs/inu/2006/435402/artclView",
+          "writer": "동북아국제통상물류학부 행정실",
+          "date": "2026.12.31",
+          "relevant": false,
+          "matched_dept": "동북아국제통상물류학부"
+        },
         {
           "title": "[창업지원단] 2026학년도 동계방학 및 2027학년도 1학기 교내봉사장학생 모집(~1/10(일)까지)",
           "link": "https://www.inu.ac.kr/bbs/inu/2006/435392/artclView",
@@ -2397,22 +2413,6 @@
           "date": "2026.10.20",
           "relevant": true,
           "matched_dept": null
-        },
-        {
-          "title": "2026학년도 동계 계절학기 강원대학교 학점교류 안내(~10. 27.(화) 13:00)",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/432066/artclView",
-          "writer": "학사과",
-          "date": "2026.10.20",
-          "relevant": true,
-          "matched_dept": null
-        },
-        {
-          "title": "2026학년도 동계 계절학기 제주대학교 학점교류 안내(~11. 5.(목) 13:00)",
-          "link": "https://www.inu.ac.kr/bbs/inu/2006/432064/artclView",
-          "writer": "학사과",
-          "date": "2026.10.20",
-          "relevant": true,
-          "matched_dept": null
         }
       ],
       "error": null
@@ -2630,6 +2630,14 @@
       "url": "https://lib.inu.ac.kr/library-guide/news/notice?page=1",
       "group": "인천대",
       "notices": [
+        {
+          "title": "전자사물함 신규(테스트) 서버 운영 안내",
+          "link": "https://lib.inu.ac.kr/library-guide/news/notice/zeridh4av5ucu44d",
+          "writer": "김*람",
+          "date": "2026.12.31",
+          "relevant": true,
+          "matched_dept": null
+        },
         {
           "title": "경기 인천지역 대학도서관 방학중 열람실 공동이용 개방 안내",
           "link": "https://lib.inu.ac.kr/library-guide/news/notice/vj132iko5kome1lm",
